@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "author": "hacmailau",
+    "description": "vBook extensions (pi)"
+  },
+  "data": [
+    {
+      "name": "Cơm Nguội Novel",
+      "author": "hacmailau",
+      "version": 7,
+      "source": "https://cnnovel.site",
+      "description": "Tìm và đọc truyện Chung/BL trên cnnovel.site. Hoàn tất xác minh phiên đọc trên Trang nguồn nếu website yêu cầu.",
+      "type": "novel",
+      "locale": "vi",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/comnguoinovel/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/comnguoinovel/icon.png"
+    },
+    {
+      "name": "Truyện Dịch AI (us)",
+      "author": "Personal",
+      "version": 5,
+      "source": "https://truyendich.me",
+      "description": "Tìm và đọc truyện qua API JSON, mặc định dùng truyendich.me.",
+      "type": "novel",
+      "locale": "vi",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/truyendichus/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/truyendichus/icon.png"
+    }
+  ]
+}
