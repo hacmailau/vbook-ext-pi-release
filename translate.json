@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "author": "hacmailau",
+    "description": "vBook extensions (pi)"
+  },
+  "data": [
+    {
+      "name": "9Router Translate",
+      "author": "vBook",
+      "version": 6,
+      "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/9router-translate",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-translate/icon.png",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-translate/plugin.zip",
+      "description": "Dịch nội dung bằng 9Router (API tương thích OpenAI)",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "ECPA Translate",
+      "author": "vBook",
+      "version": 2,
+      "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/ecpa-translate",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/icon.png",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/plugin.zip",
+      "description": "Dịch nội dung bằng ECPA (EasyCLIProxyAPI, API tương thích OpenAI)",
+      "type": "translate",
+      "locale": "global"
+    }
+  ]
+}

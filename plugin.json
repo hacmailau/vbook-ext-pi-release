@@ -16,6 +16,17 @@
       "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/comnguoinovel/icon.png"
     },
     {
+      "name": "Truyện Dịch AI",
+      "author": "hacmailau",
+      "version": 3,
+      "source": "https://truyendichai.com",
+      "description": "Truyện dịch AI từ truyendichai.com. Cần mở site trong trình duyệt vBook để qua Cloudflare.",
+      "type": "novel",
+      "locale": "vi",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/truyendichai/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/truyendichai/icon.png"
+    },
+    {
       "name": "Truyện Dịch AI (us)",
       "author": "Personal",
       "version": 5,
@@ -25,6 +36,39 @@
       "locale": "vi",
       "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/truyendichus/plugin.zip",
       "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/truyendichus/icon.png"
+    },
+    {
+      "name": "9Router Translate",
+      "author": "vBook",
+      "version": 6,
+      "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/9router-translate",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-translate/icon.png",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-translate/plugin.zip",
+      "description": "Dịch nội dung bằng 9Router (API tương thích OpenAI)",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "ECPA Translate",
+      "author": "vBook",
+      "version": 2,
+      "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/ecpa-translate",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/icon.png",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/plugin.zip",
+      "description": "Dịch nội dung bằng ECPA (EasyCLIProxyAPI, API tương thích OpenAI)",
+      "type": "translate",
+      "locale": "global"
+    },
+    {
+      "name": "9Router AI",
+      "author": "vBook",
+      "version": 3,
+      "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/9router-ai",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-ai/icon.png",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-ai/plugin.zip",
+      "description": "Trợ lý AI dùng 9Router (API tương thích OpenAI: chat, tóm tắt, giải thích, hỗ trợ tool)",
+      "type": "ai",
+      "locale": "global"
     }
   ]
 }
