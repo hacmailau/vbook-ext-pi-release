@@ -51,7 +51,7 @@
     {
       "name": "ECPA Translate",
       "author": "vBook",
-      "version": 2,
+      "version": 4,
       "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/ecpa-translate",
       "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/icon.png",
       "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/plugin.zip",
