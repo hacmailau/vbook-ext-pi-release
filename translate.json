@@ -7,7 +7,7 @@
     {
       "name": "9Router Translate",
       "author": "vBook",
-      "version": 9,
+      "version": 10,
       "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/9router-translate",
       "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-translate/icon.png",
       "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/9router-translate/plugin.zip",
