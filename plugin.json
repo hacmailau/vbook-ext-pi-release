@@ -69,6 +69,16 @@
       "description": "Trợ lý AI dùng 9Router (API tương thích OpenAI: chat, tóm tắt, giải thích, hỗ trợ tool)",
       "type": "ai",
       "locale": "global"
+    },
+    {
+      "name": "Hy Translate",
+      "author": "hacmailau",
+      "version": 1,
+      "source": "https://translate.hunyuan.tencent.com",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/hy3-translate/plugin.zip",
+      "description": "Dịch qua Tencent Hy với 9 phong cách có sẵn. Không cần nhập API key.",
+      "type": "translate",
+      "locale": "vi"
     }
   ]
 }
