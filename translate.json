@@ -18,8 +18,9 @@
     {
       "name": "Hy Translate",
       "author": "hacmailau",
-      "version": 2,
+      "version": 3,
       "source": "https://translate.hunyuan.tencent.com",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/hy3-translate/icon.png",
       "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/hy3-translate/plugin.zip",
       "description": "Dịch qua Tencent Hy với 9 phong cách có sẵn. Không cần nhập API key.",
       "type": "translate",
