@@ -49,17 +49,6 @@
       "locale": "global"
     },
     {
-      "name": "ECPA Translate",
-      "author": "vBook",
-      "version": 4,
-      "source": "https://github.com/hacmailau/vbook-ext-pi-release/tree/main/ecpa-translate",
-      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/icon.png",
-      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/ecpa-translate/plugin.zip",
-      "description": "Dịch nội dung bằng ECPA (EasyCLIProxyAPI, API tương thích OpenAI)",
-      "type": "translate",
-      "locale": "global"
-    },
-    {
       "name": "9Router AI",
       "author": "vBook",
       "version": 3,
