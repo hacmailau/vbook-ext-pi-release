@@ -5,6 +5,18 @@
   },
   "data": [
     {
+      "name": "18mh Web",
+      "author": "B",
+      "version": 1,
+      "source": "https://18mh.net",
+      "description": "Đọc truyện chữ trên 18mh.net/novel",
+      "type": "novel",
+      "locale": "zh-CN",
+      "tag": "nsfw",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/18mh/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/18mh/icon.png"
+    },
+    {
       "name": "AliceSW Web",
       "author": "vBook",
       "version": 2,
