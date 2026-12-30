@@ -84,6 +84,17 @@
       "locale": "global"
     },
     {
+      "name": "Muse Translate",
+      "author": "vBook",
+      "version": 9,
+      "source": "https://muse.ai",
+      "description": "Dịch nội dung bằng tài khoản Muse (muse.ai) của bạn. Đăng nhập muse.ai trong trình duyệt của vBook trước khi dùng",
+      "type": "translate",
+      "locale": "global",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/muse-translate/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/muse-translate/icon.png"
+    },
+    {
       "name": "Hy Translate",
       "author": "hacmailau",
       "version": 3,
