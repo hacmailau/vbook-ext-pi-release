@@ -6,10 +6,10 @@
   "data": [
     {
       "name": "18mh Web",
-      "author": "B",
-      "version": 1,
+      "author": "hacmailau",
+      "version": 2,
       "source": "https://18mh.net",
-      "description": "Đọc truyện chữ trên 18mh.net/novel",
+      "description": "Đọc truyện chữ trên 18mh.net/novel. Phát triển từ bản của B.",
       "type": "novel",
       "locale": "zh-CN",
       "tag": "nsfw",
@@ -18,8 +18,8 @@
     },
     {
       "name": "AliceSW Web",
-      "author": "vBook",
-      "version": 2,
+      "author": "hacmailau",
+      "version": 3,
       "source": "https://www.alicesw.com",
       "description": "Đọc truyện trên alicesw.com. Từ chương 31 cần đăng nhập: mở Trang nguồn trong vBook và đăng nhập một lần.",
       "type": "novel",
