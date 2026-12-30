@@ -19,9 +19,9 @@
     {
       "name": "Cơm Nguội Novel",
       "author": "hacmailau",
-      "version": 7,
+      "version": 8,
       "source": "https://cnnovel.site",
-      "description": "Tìm và đọc truyện Chung/BL trên cnnovel.site. Hoàn tất xác minh phiên đọc trên Trang nguồn nếu website yêu cầu.",
+      "description": "Tìm truyện Chung/BL trên cnnovel.site. Đọc chương trên Trang nguồn.",
       "type": "novel",
       "locale": "vi",
       "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/comnguoinovel/plugin.zip",
