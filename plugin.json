@@ -5,6 +5,18 @@
   },
   "data": [
     {
+      "name": "AliceSW Web",
+      "author": "vBook",
+      "version": 1,
+      "source": "https://www.alicesw.com",
+      "description": "Đọc truyện trên alicesw.com. Từ chương 31 cần đăng nhập: mở Trang nguồn trong vBook và đăng nhập một lần.",
+      "type": "novel",
+      "locale": "zh-CN",
+      "tag": "nsfw",
+      "path": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/alicesw/plugin.zip",
+      "icon": "https://raw.githubusercontent.com/hacmailau/vbook-ext-pi-release/main/alicesw/icon.png"
+    },
+    {
       "name": "Cơm Nguội Novel",
       "author": "hacmailau",
       "version": 7,
